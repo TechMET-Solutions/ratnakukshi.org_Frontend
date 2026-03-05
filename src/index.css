@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   --primary-color: #4285F4;
   --primary-hover: #3b78db;
